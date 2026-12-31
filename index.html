@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b20">
+  <meta name="description"
+    content="Send a little wish into a glowing night sky. Create a lantern, watch it rise, and explore wishes shared by visitors around the world." />
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lantern Wishes | Send a Wish Into the Night Sky">
+  <meta property="og:description"
+    content="Create a glowing lantern, send your wish into the night sky, and explore wishes shared by visitors around the world.">
+  <meta property="og:site_name" content="Lantern Wishes">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lantern Wishes | Send a Wish Into the Night Sky">
+  <meta name="twitter:description"
+    content="Create a glowing lantern and send your wish into a shared, storybook night sky.">
+  <title>Lantern Wishes | Send a Wish Into the Night Sky</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <main class="sky" aria-label="A night sky with floating wish lanterns">
+    <button class="home-button" id="home-button" type="button" aria-label="Back to home page">
+      <span aria-hidden="true">←</span> Home
+    </button>
+    <section class="landing" aria-label="Welcome to Lantern Wishes">
+      <div class="storybook-lanterns" aria-hidden="true" id="storybook-lanterns"></div>
+      <div class="landing-content">
+        <p class="eyebrow">A little sky, just for us</p>
+        <h1>Lantern Wishes</h1>
+        <p class="subtitle">Every lantern carries a little piece of my heart. No matter where life takes us, I’ll keep
+          choosing you. Make a wish and send it into our sky.</p>
+        <button class="make-wish" id="make-wish" type="button">Make a wish</button>
+      </div>
+      <footer class="landing-footer" aria-label="Project credits">
+        <span class="creator-credit">Built with 💖 by <strong>Your Girl</strong></span>
+      </footer>
+      <div class="storybook-couple" aria-hidden="true">
+        <div class="hill"></div>
+        <div class="boat"></div>
+        <div class="figure princess"></div>
+        <div class="figure companion"></div>
+        <div class="reflection"></div>
+      </div>
+    </section>
+    <div class="moon" aria-hidden="true"></div>
+    <section class="lantern-field" aria-label="Floating wish lanterns">
+      <button class="lantern" style="--x:35%;--rest:56%;--delay:-8s;--sway:5s;--size:37px"
+        aria-label="Floating lantern"><span class="shell"><i class="flame"></i></span><i class="rim"></i></button>
+      <button class="lantern wish-left" style="--x:53%;--rest:71%;--delay:-14s;--sway:6s;--size:43px"
+        aria-label="Floating lantern"><span class="shell"><i class="flame"></i></span><i class="rim"></i></button>
+      <button class="lantern wish-left" style="--x:69%;--rest:48%;--delay:-5s;--sway:4.5s;--size:34px"
+        aria-label="Floating lantern"><span class="shell"><i class="flame"></i></span><i class="rim"></i></button>
+      <button class="lantern wish-left" style="--x:82%;--rest:64%;--delay:-19s;--sway:5.5s;--size:40px"
+        aria-label="Floating lantern"><span class="shell"><i class="flame"></i></span><i class="rim"></i></button>
+      <button class="lantern" style="--x:43%;--rest:83%;--delay:-11s;--sway:6.5s;--size:33px"
+        aria-label="Floating lantern"><span class="shell"><i class="flame"></i></span><i class="rim"></i></button>
+    </section>
+    <form class="composer" id="wish-form">
+      <label for="wish-input">Send a little wish</label>
+      <input id="wish-input" type="text" maxlength="100" placeholder="Write your wish…" aria-label="Write your wish"
+        required>
+      <button type="submit">Fly wish ✦</button>
+      <span class="wish-status" id="wish-status" role="status" aria-live="polite"></span>
+    </form>
+    <footer class="wish-footer" aria-label="Project credits">
+      <span>Built with 💖 by <strong>Your Girl</strong></span>
+    </footer>
+    <div class="horizon" aria-hidden="true"></div>
+  </main>
+  <script src="scripts/app.js" type="module"></script>
+</body>
+
+</html>
